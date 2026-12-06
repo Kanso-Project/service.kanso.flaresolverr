@@ -2,7 +2,7 @@
 
 `service.kanso.flaresolverr` is a self-contained Kodi add-on that hosts a local instance of the [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) proxy server to bypass Cloudflare and other advanced anti-bot protections.
 
-By running FlareSolverr directly on your device, Kodi add-ons (such as Megacloud Decryptor or Otaku) can seamlessly resolve Cloudflare challenges without relying on external, third-party server infrastructure.
+By running FlareSolverr directly on your device, Kodi add-ons (such as Megacloud Decryptor or Kanso) can seamlessly resolve Cloudflare challenges without relying on external, third-party server infrastructure.
 
 ## Features
 - **Local Proxy:** Runs entirely on-device, listening locally on port `8191` (configurable in settings).

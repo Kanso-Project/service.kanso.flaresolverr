@@ -8,5 +8,6 @@ jobs:
     with:
       addon_id: service.kanso.flaresolverr
       display_name: Kanso FlareSolverr Service
+      channel: omega
     secrets:
       KANSO_REPO_TOKEN: ${{ secrets.KANSO_REPO_TOKEN }}

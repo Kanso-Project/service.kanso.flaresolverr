@@ -7,6 +7,7 @@
     <extension point="xbmc.addon.metadata">
         <platform>all</platform>
         <license>MIT</license>
+        <website>https://kanso-project.github.io/</website>
         <source>https://github.com/Kanso-Project/service.kanso.flaresolverr</source>
         <summary lang="en_GB">Local FlareSolverr service for Kodi.</summary>
         <description lang="en_GB">Runs a headless local FlareSolverr proxy to solve Cloudflare and other challenges natively inside Kodi.</description>

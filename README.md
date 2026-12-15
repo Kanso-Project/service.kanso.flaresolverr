@@ -1,3 +1,5 @@
+This is a Proof of Concept that works on Linux. Available for reference, NOT RECOMMENDED FOR PRODUCTION USE.
+
 # FlareSolverr Service for Kodi
 
 `service.kanso.flaresolverr` is a self-contained Kodi add-on that hosts a local instance of the [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) proxy server to bypass Cloudflare and other advanced anti-bot protections.
